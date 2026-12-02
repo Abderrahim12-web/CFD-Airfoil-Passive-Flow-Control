@@ -1,5 +1,5 @@
 
-### CFD Investigation of Passive Flow Control Using Surface Dimples
+# CFD Investigation of Passive Flow Control Using Surface Dimples
 
 ## 1. Project Overview
 
