@@ -60,8 +60,6 @@ The investigation focuses on:
 - Drag coefficient (CD)
 - Comparative aerodynamic performance
 
-Simulation contours, mesh visualizations, and aerodynamic comparison plots will be documented here as results become available.
-
 | Airfoil | AoA | Lift Change | Drag Change | L/D Change |
 |---|---:|---:|---:|---:|
 | NACA 0018 | 15° | +29.06% | -21.18% | +63.76% |
