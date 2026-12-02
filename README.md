@@ -62,6 +62,18 @@ The investigation focuses on:
 
 Simulation contours, mesh visualizations, and aerodynamic comparison plots will be documented here as results become available.
 
+| Airfoil | AoA | Lift Change | Drag Change | L/D Change |
+|---|---:|---:|---:|---:|
+| NACA 0018 | 15° | +29.06% | -21.18% | +63.76% |
+| NACA 0021 | 15° | +46.72% | Increased | Decreased |
+| NACA 4412 | 15° | +70.04% | -24.52% | +125.14% |
+
+The results indicate that the aerodynamic influence of surface dimples varies considerably with airfoil geometry and angle of attack.
+Among the investigated configurations, the dimpled NACA 4412 at 15° AoA demonstrated the largest improvement, achieving a 70.04% increase in lift and a 125.14% improvement in lift-to-drag ratio while reducing drag by 24.52%.
+
+These findings highlight the potential of surface dimples as a passive flow-control technique, although their effectiveness is dependent on the airfoil profile and operating conditions.
+
+
 ## 7. Software and Tools
 
 - ANSYS DesignModeler
