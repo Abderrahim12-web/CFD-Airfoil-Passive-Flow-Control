@@ -1,5 +1,4 @@
-# CFD-Airfoil-Passive-Flow-Control
-# Dimpled Airfoil Aerodynamics
+
 ### CFD Investigation of Passive Flow Control Using Surface Dimples
 
 ## 1. Project Overview
